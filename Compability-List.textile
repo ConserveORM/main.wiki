@@ -1,0 +1,19 @@
+*List of database engines compatible with Conserve*
+
+|Name|Type|Status|
+|"H2":http://www.h2database.com/html/main.html|<font color="0x006F00">Open source</font>|✔|
+|"PostgreSQL":http://www.postgresql.org/ 	|<font color="0x006F00">Open source</font>|✔|
+|"SQLite":http://www.sqlite.org/ 	|<font color="0x006F00">Open source</font>|✔|
+|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |<font color="0x006F00">Open source</font>|✔|
+|"FireBird":http://www.firebirdsql.org/ |<font color="0x006F00">Open source</font>|	✔ 	|
+|"HSQLDB":http://hsqldb.org/ |<font color="0x006F00">Open source</font>|	✔|
+|"MySQL":http://www.mysql.com/ |<font color="0x006F00">Open source</font>|✔|
+|"MariaDB":http://mariadb.org/ |<font color="0x006F00">Open source</font>|Planned|
+|"Ingres":http://www.actian.com/products/ingres |<font color="0x006F00">Open source</font>|Planned|
+|"MonetDB":http://www.monetdb.org/Home |<font color="0x006F00">Open source</font>|Planned|
+|"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|
+|"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|
+|"Informix":http://ibm.com/software/data/informix/ |Proprietary|Planned|
+|"DB2":http://ibm.com/software/data/db2/ |Proprietary|Planned|
+|"MS Access":http://office.microsoft.com/en-us/access/default.aspx |Proprietary|Planned|
+|"MaxDB":http://scn.sap.com/community/maxdb |Proprietary|Planned|
