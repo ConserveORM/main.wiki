@@ -128,89 +128,78 @@ Conserve will match all non-null properties of the example object.
 
 It might be unfamiliar at first (especially if you're used to concatenating string literals to get the object you want), so it might be simpler to show an example.
 Let's say that we want to retrieve the object we saved earlier. All we do is create an 'example' object and compose an `Equal` clause with it
-{{{
-TextObject example = new TextObject();
-example.setText("The quick brown fox");
-List<TextObject>res  = pm.getObjects(TextObject.class, new Equal(example));
-System.out.println(res.get(0).getKeyWords());
-}}}
+    TextObject example = new TextObject();
+    example.setText("The quick brown fox");
+    List<TextObject>res  = pm.getObjects(TextObject.class, new Equal(example));
+    System.out.println(res.get(0).getKeyWords());
+
 
 The above code will print out the string "[The, fox, quick, brown]", which was retrieved from the database.
 Note that Conserve did not match up the keywords when selecting, as the example's keywords were empty.
 
 Speaking of keywords: The `getKeyWords()` method returns a `Set`, and `Set`s are unordered. This means that Conserve will return any object that has all the keywords that the example has, no matter what order they are given in:
-{{{
-example.setText(null);
-example.setKeyWords(new String[]{"brown"});
-res  = pm.getObjects(TextObject.class, new Equal(example));
-System.out.println(res.get(0).getText());
-}}}
+    example.setText(null);
+    example.setKeyWords(new String[]{"brown"});
+    res  = pm.getObjects(TextObject.class, new Equal(example));
+    System.out.println(res.get(0).getText());
 
 This will print out the string "The quick brown fox".
 
 There are several clause classes besides `Equal`, and they all pretty much do what they say on the tin. `Different`, for example, finds all objects that do not match the given example object:
-{{{
-res = pm.getObjects(TextObject.class, new Different(a));
-if(res.size()==0)
-{
-	System.out.println("No matches found.");
-}
-}}}
+    res = pm.getObjects(TextObject.class, new Different(a));
+    if(res.size()==0)
+    {
+    	System.out.println("No matches found.");
+    }
 
 You can combine several clauses using the `And` and `Or` classes. There is a special clause called `All`, which simply returns all objects of a given class.
 
 Using the search-by-example approach makes it very simple to create complex queries - Conserve will generate the appropriate joins and sub-queries for you. Here is how you find all books by authors that have written about crime (The `Author` and `Book` classes are from the Conserve test suite):
-{{{
-Author crimeAuthor = new Author();
-Book crimeBook = new Book();
-crimeBook.addKeyWord("crime");
-crimeAuthor.addBook(crimeBook);
-Book seekBook = new Book();
-seekBook.addAuthor(crimeAuthor);
-List<Book> crimeAuthorBooks = persist.getObjects(Book.class, new Equal(seekBook));
-}}}
+    Author crimeAuthor = new Author();
+    Book crimeBook = new Book();
+    crimeBook.addKeyWord("crime");
+    crimeAuthor.addBook(crimeBook);
+    Book seekBook = new Book();
+    seekBook.addAuthor(crimeAuthor);
+    List<Book> crimeAuthorBooks = persist.getObjects(Book.class, new Equal(seekBook));
 
 Conserve also lets you search class hierarchies.
 
 Let's say we have two classes, `FooTextObject` and `BarTextObject`, who are both direct subclasses of our class `TextObject`.
 We insert one object each of `FooTextObject`, `BarTextObject` and `TextObject` into the database:
-{{{
-TextObject a = new TextObject();
-a.setText("The quick brown fox");
-a.setKeyWords(a.getText().split(" "));
-pm.saveObject(a);
-FooTextObject foo = new FooTextObject();
-foo.setKeyWords(new String[] { "The", "quick", "brown", "dog" });
-pm.saveObject(foo);
-BarTextObject bar = new BarTextObject();
-bar.setKeyWords(new String[] { "The", "quick", "brown", "rabbit" });
-pm.saveObject(bar);
-}}}
+
+    TextObject a = new TextObject();
+    a.setText("The quick brown fox");
+    a.setKeyWords(a.getText().split(" "));
+    pm.saveObject(a);
+    FooTextObject foo = new FooTextObject();
+    foo.setKeyWords(new String[] { "The", "quick", "brown", "dog" });
+    pm.saveObject(foo);
+    BarTextObject bar = new BarTextObject();
+    bar.setKeyWords(new String[] { "The", "quick", "brown", "rabbit" });
+    pm.saveObject(bar);
+    
 
 Now we can find all instances of `TextObject` or any of its subclasses that contain the keyword "brown":
-{{{
-TextObject example = new TextObject();
-example.setKeyWords(new String[] { "brown" });
-List<TextObject> list = pm.getObjects(TextObject.class, new Equal(example));
-System.out.println(list.size());
-}}}
+
+    TextObject example = new TextObject();
+    example.setKeyWords(new String[] { "brown" });
+    List<TextObject> list = pm.getObjects(TextObject.class, new Equal(example));
+    System.out.println(list.size());
 
 This code should output "3".
 
 We can find all instances of `FooTextObject` that contain the keyword "brown":
-{{{
-List<FooTextObject> fooList = pm.getObjects(FooTextObject.class, new Equal(example));
-System.out.println(fooList.size());
-}}}
+    List<FooTextObject> fooList = pm.getObjects(FooTextObject.class, new Equal(example));
+    System.out.println(fooList.size());
 
 This code should output "1".
 
 We can also find all instances of `TextObject` that contain the keyword "rabbit":
-{{{
-example.setKeyWords(new String[] { "rabbit" });
-List<TextObject> rabbitList = pm.getObjects(TextObject.class, new Equal(example));
-System.out.println(rabbitList.size());
-}}}
+    example.setKeyWords(new String[] { "rabbit" });
+    List<TextObject> rabbitList = pm.getObjects(TextObject.class, new Equal(example));
+    System.out.println(rabbitList.size());
+
 
 This code should output "1".
 
@@ -272,7 +261,7 @@ System.out.println("Deleted " + deleted + " record(s)");
 
 The above example will output "Deleted 1 record(s)", provided there was one `TextObject` stored in your database.
 
-=Update objects:=
+## Update objects:
 Updating an object simply consists of changing its attribute(s) and saving it again. Conserve will detect that the object already exists and update the database accordingly.
 
 Please note that this only works if the `PersistenceManager` you re-save the object with is the same that you originally loaded it with. If you re-save the object with a different `PersistenceManager`, a new object will be created in the database.
