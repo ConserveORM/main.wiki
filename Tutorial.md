@@ -228,7 +228,7 @@ This example shows you how to sort `Person` objects descending by last name:
     
     // sort descending by last name
     List<Person> res = 
-            pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
+          pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
     
     // print the results
     for (Person p : res)
@@ -253,13 +253,15 @@ Any number of `Ascending` or `Descending` objects can be grouped in an `Order` o
 An `Order` object can also impose limit and offset constraints. Limit means that you only get a limited number of results. This is how you get only the first three results:  
 
     List<Person> res = pm.getObjects(Person.class, new All(), 
-    	new Order( 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
+    	new Order( 3, new Ascending(firstNameSort), 
+                      new Ascending(lastNameSort)));
 
 
 Offset means that you skip a number of results at the beginning. This is how you skip the first 3 results and get the next 2:  
 
     List<Person> res = pm.getObjects(Person.class, new All(), 
-    	new Order(2, 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
+    	new Order(2, 3, new Ascending(firstNameSort), 
+                        new Ascending(lastNameSort)));
 
 
 ## Delete objects:
