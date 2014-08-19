@@ -64,12 +64,12 @@ The whole class looks like this:
          * @param args
          * @throws SQLException 
          */
-            public static void main(String[] args) throws SQLException
-            {
-                PersistenceManager pm = new PersistenceManager("org.sqlite.JDBC",
-                          "jdbc:sqlite:tutorial.db", 
-                          "myuser", 
-                          "mypassword");
+        public static void main(String[] args) throws SQLException
+        {
+                PersistenceManager pm = 
+                          new PersistenceManager("org.sqlite.JDBC",
+                                                 "jdbc:sqlite:tutorial.db", 
+                                                 "myuser", "mypassword");
     
             //normally you would do stuff here
     
@@ -127,7 +127,8 @@ If you want to find, for example, all objects of a given class that share one pa
 Conserve will match all non-null properties of the example object.
 
 It might be unfamiliar at first (especially if you're used to concatenating string literals to get the object you want), so it might be simpler to show an example.
-Let's say that we want to retrieve the object we saved earlier. All we do is create an 'example' object and compose an `Equal` clause with it
+Let's say that we want to retrieve the object we saved earlier. All we do is create an 'example' object and compose an `Equal` clause with it  
+
     TextObject example = new TextObject();
     example.setText("The quick brown fox");
     List<TextObject>res  = pm.getObjects(TextObject.class, new Equal(example));
@@ -137,7 +138,8 @@ Let's say that we want to retrieve the object we saved earlier. All we do is cre
 The above code will print out the string "[The, fox, quick, brown]", which was retrieved from the database.
 Note that Conserve did not match up the keywords when selecting, as the example's keywords were empty.
 
-Speaking of keywords: The `getKeyWords()` method returns a `Set`, and `Set`s are unordered. This means that Conserve will return any object that has all the keywords that the example has, no matter what order they are given in:
+Speaking of keywords: The `getKeyWords()` method returns a `Set`, and `Set`s are unordered. This means that Conserve will return any object that has all the keywords that the example has, no matter what order they are given in:  
+
     example.setText(null);
     example.setKeyWords(new String[]{"brown"});
     res  = pm.getObjects(TextObject.class, new Equal(example));
@@ -145,7 +147,8 @@ Speaking of keywords: The `getKeyWords()` method returns a `Set`, and `Set`s are
 
 This will print out the string "The quick brown fox".
 
-There are several clause classes besides `Equal`, and they all pretty much do what they say on the tin. `Different`, for example, finds all objects that do not match the given example object:
+There are several clause classes besides `Equal`, and they all pretty much do what they say on the tin. `Different`, for example, finds all objects that do not match the given example object:  
+
     res = pm.getObjects(TextObject.class, new Different(a));
     if(res.size()==0)
     {
@@ -154,7 +157,8 @@ There are several clause classes besides `Equal`, and they all pretty much do wh
 
 You can combine several clauses using the `And` and `Or` classes. There is a special clause called `All`, which simply returns all objects of a given class.
 
-Using the search-by-example approach makes it very simple to create complex queries - Conserve will generate the appropriate joins and sub-queries for you. Here is how you find all books by authors that have written about crime (The `Author` and `Book` classes are from the Conserve test suite):
+Using the search-by-example approach makes it very simple to create complex queries - Conserve will generate the appropriate joins and sub-queries for you. Here is how you find all books by authors that have written about crime (The `Author` and `Book` classes are from the Conserve test suite):  
+
     Author crimeAuthor = new Author();
     Book crimeBook = new Book();
     crimeBook.addKeyWord("crime");
@@ -210,54 +214,53 @@ Instead of boring you with lots of examples, we'll leave you to experiment. Have
 ## Sorting and limits:
 Sorting is done by passing objects of the type `Order` to the `getObjects` method. There are two to choose from: `Ascending` (which sorts ascending) and `Descending` (which -- surprise -- sorts descending).  These objects sort based on the non-null properties of the example object you pass to them, just like the relational classes discussed in the previous section.
 This example shows you how to sort `Person` objects descending by last name:
-{{{
-// create the sorting object
-Person lastNameSort = new Person();
 
-// the value of LastName does not matter, only that it is not null
-lastNameSort.setLastName("foo");
+    // create the sorting object
+    Person lastNameSort = new Person();
+    
+    // the value of LastName does not matter, only that it is not null
+    lastNameSort.setLastName("foo");
+    
+    // sort descending by last name
+    List<Person> res = pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
+    
+    // print the results
+    for (Person p : res)
+    	System.out.println(p.getLastName() + ", " + p.getFirstName());
 
-// sort descending by last name
-List<Person> res = pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
+Any number of `Ascending` or `Descending` objects can be grouped in an `Order` object. This snippet shows you how to sort `Person` objects descending according to lastname, then ascending according to firstname:  
 
-// print the results
-for (Person p : res)
-	System.out.println(p.getLastName() + ", " + p.getFirstName());
-}}}
+    //create the sorting objects
+    Person lastNameSort = new Person();
+    Person firstNameSort = new Person();
+    
+    //the values of LastName and FirstName do not matter, only that they are not null
+    lastNameSort.setLastName("foo");
+    firstNameSort.setFirstName("bar");
+    
+    //sort descending by last name, then ascending by first name
+    List<Person> res = pm.getObjects(Person.class, new All(), 
+    	new Order(new Descending(lastNameSort),new Ascending(firstNameSort)));
 
-Any number of `Ascending` or `Descending` objects can be grouped in an `Order` object. This snippet shows you how to sort `Person` objects descending according to lastname, then ascending according to firstname:
-{{{
-//create the sorting objects
-Person lastNameSort = new Person();
-Person firstNameSort = new Person();
 
-//the values of LastName and FirstName do not matter, only that they are not null
-lastNameSort.setLastName("foo");
-firstNameSort.setFirstName("bar");
+An `Order` object can also impose limit and offset constraints. Limit means that you only get a limited number of results. This is how you get only the first three results:  
 
-//sort descending by last name, then ascending by first name
-List<Person> res = pm.getObjects(Person.class, new All(), 
-	new Order(new Descending(lastNameSort),new Ascending(firstNameSort)));
-}}}
+    List<Person> res = pm.getObjects(Person.class, new All(), 
+    	new Order( 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
 
-An `Order` object can also impose limit and offset constraints. Limit means that you only get a limited number of results. This is how you get only the first three results:
-{{{
-List<Person> res = pm.getObjects(Person.class, new All(), 
-	new Order( 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
-}}}
 
-Offset means that you skip a number of results at the beginning. This is how you skip the first 3 results and get the next 2:
-{{{
-List<Person> res = pm.getObjects(Person.class, new All(), 
-	new Order(2, 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
-}}}
+Offset means that you skip a number of results at the beginning. This is how you skip the first 3 results and get the next 2:  
+
+    List<Person> res = pm.getObjects(Person.class, new All(), 
+    	new Order(2, 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
+
 
 ## Delete objects:
-Deleting works exactly like searching, but instead of returning a list of found objects, the `deleteObjects` family of methods return an integer indicating how many records were deleted:
-{{{
-int deleted = pm.deleteObjects(TextObject.class, new All());
-System.out.println("Deleted " + deleted + " record(s)");
-}}}
+Deleting works exactly like searching, but instead of returning a list of found objects, the `deleteObjects` family of methods return an integer indicating how many records were deleted:  
+
+    int deleted = pm.deleteObjects(TextObject.class, new All());
+    System.out.println("Deleted " + deleted + " record(s)");
+
 
 The above example will output "Deleted 1 record(s)", provided there was one `TextObject` stored in your database.
 
