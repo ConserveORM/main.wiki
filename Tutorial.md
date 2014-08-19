@@ -165,7 +165,8 @@ Using the search-by-example approach makes it very simple to create complex quer
     crimeAuthor.addBook(crimeBook);
     Book seekBook = new Book();
     seekBook.addAuthor(crimeAuthor);
-    List<Book> crimeAuthorBooks = persist.getObjects(Book.class, new Equal(seekBook));
+    List<Book> crimeAuthorBooks = 
+               persist.getObjects(Book.class, new Equal(seekBook));
 
 Conserve also lets you search class hierarchies.
 
@@ -193,17 +194,18 @@ Now we can find all instances of `TextObject` or any of its subclasses that cont
 
 This code should output "3".
 
-We can find all instances of `FooTextObject` that contain the keyword "brown":
+We can find all instances of `FooTextObject` that contain the keyword "brown":  
+
     List<FooTextObject> fooList = pm.getObjects(FooTextObject.class, new Equal(example));
     System.out.println(fooList.size());
 
 This code should output "1".
 
-We can also find all instances of `TextObject` that contain the keyword "rabbit":
+We can also find all instances of `TextObject` that contain the keyword "rabbit":  
+
     example.setKeyWords(new String[] { "rabbit" });
     List<TextObject> rabbitList = pm.getObjects(TextObject.class, new Equal(example));
     System.out.println(rabbitList.size());
-
 
 This code should output "1".
 
