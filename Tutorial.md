@@ -189,14 +189,16 @@ Now we can find all instances of `TextObject` or any of its subclasses that cont
 
     TextObject example = new TextObject();
     example.setKeyWords(new String[] { "brown" });
-    List<TextObject> list = pm.getObjects(TextObject.class, new Equal(example));
+    List<TextObject> list = 
+               pm.getObjects(TextObject.class, new Equal(example));
     System.out.println(list.size());
 
 This code should output "3".
 
 We can find all instances of `FooTextObject` that contain the keyword "brown":  
 
-    List<FooTextObject> fooList = pm.getObjects(FooTextObject.class, new Equal(example));
+    List<FooTextObject> fooList = 
+               pm.getObjects(FooTextObject.class, new Equal(example));
     System.out.println(fooList.size());
 
 This code should output "1".
@@ -204,7 +206,8 @@ This code should output "1".
 We can also find all instances of `TextObject` that contain the keyword "rabbit":  
 
     example.setKeyWords(new String[] { "rabbit" });
-    List<TextObject> rabbitList = pm.getObjects(TextObject.class, new Equal(example));
+    List<TextObject> rabbitList = 
+               pm.getObjects(TextObject.class, new Equal(example));
     System.out.println(rabbitList.size());
 
 This code should output "1".
@@ -224,7 +227,8 @@ This example shows you how to sort `Person` objects descending by last name:
     lastNameSort.setLastName("foo");
     
     // sort descending by last name
-    List<Person> res = pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
+    List<Person> res = 
+               pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
     
     // print the results
     for (Person p : res)
