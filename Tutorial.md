@@ -88,32 +88,29 @@ In the rest of the tutorial we will omit complete code listings and instead focu
 
 ## Save an object:
 Now that you have a `PersistenceManager` object, you can save objects. Let's create an instance of a simple data class and store it. We'll use an object of a class we've created and called `TextObject`, which will look something like this:
-{{{
-class TextObject
-{
-    private String text;
-    private Set<String> keyWords;
-    // ... getters and setters here ...
-}
-}}}
+
+    class TextObject
+    {
+        private String text;
+        private Set<String> keyWords;
+        // ... getters and setters here ...
+    }
 
 All we have to do is create the object, fill in some data and save it:
-{{{
-TextObject a = new TextObject();
-a.setText("The quick brown fox");
-a.setKeyWords(a.getText().split(" "));
-pm.saveObject(a);
-}}}
+    TextObject a = new TextObject();
+    a.setText("The quick brown fox");
+    a.setKeyWords(a.getText().split(" "));
+    pm.saveObject(a);
 
 That's all there is to it, really. Conserve handles creating a connection, checking if the table exists, creating a transaction and committing the transaction when you're done. If you want to handle transactions yourself, you can do that also:
-{{{
-ConnectionWrapper cw = pm.getConnectionWrapper();
-TextObject a = new TextObject();
-a.setText("The quick brown fox");
-a.setKeyWords(a.getText().split(" "));
-pm.saveObject(cw,a);
-cw.commitAndDiscard();
-}}}
+
+    ConnectionWrapper cw = pm.getConnectionWrapper();
+    TextObject a = new TextObject();
+    a.setText("The quick brown fox");
+    a.setKeyWords(a.getText().split(" "));
+    pm.saveObject(cw,a);
+    cw.commitAndDiscard();
+
 
 Here, we request a `ConnectionWrapper` object from the `PersistenceManager`. This lets us tell Conserve that we do not want any changes to be committed until we call `commit()` or, as in this example, `commitAndDiscard()`.
 This is sometimes faster, especially if you are doing several similar insert operations in a row.
