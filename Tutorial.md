@@ -228,7 +228,7 @@ This example shows you how to sort `Person` objects descending by last name:
     
     // sort descending by last name
     List<Person> res = 
-               pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
+            pm.getObjects(Person.class, new All(), new Descending(lastNameSort));
     
     // print the results
     for (Person p : res)
@@ -240,7 +240,8 @@ Any number of `Ascending` or `Descending` objects can be grouped in an `Order` o
     Person lastNameSort = new Person();
     Person firstNameSort = new Person();
     
-    //the values of LastName and FirstName do not matter, only that they are not null
+    //the values of LastName and FirstName do not matter, 
+    //only that they are not null
     lastNameSort.setLastName("foo");
     firstNameSort.setFirstName("bar");
     
