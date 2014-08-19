@@ -29,57 +29,54 @@ That's it, you've now installed Conserve and SQLite.
 Now that everything is installed, we're ready to start programming with Conserve.
 Just fire up your favourite code editor and create a new Java class.
 
-Then, import the Conserve library:
-{{{
-import org.conserve.PersistenceManager;
-}}}
+Then, import the Conserve library:  
+`import org.conserve.PersistenceManager;`
 
-Inside a method body, create an instance of the `PersistenceManager`:
-{{{
-PersistenceManager pm = new PersistenceManager("org.sqlite.JDBC","jdbc:sqlite:tutorial.db", "myuser", "mypassword");
-}}}
+
+Inside a method body, create an instance of the `PersistenceManager`:  
+
+    PersistenceManager pm = new PersistenceManager("org.sqlite.JDBC",
+                                                   "jdbc:sqlite:tutorial.db", 
+                                                   "myuser", "mypassword");
 
 That's it! The "org.sqlite.JDBC"string is the class name of the JDBC driver. If you are using a JDBC version 4.0 or better driver, you can omit this. We've only included it here because SQLite does not have a version 4.0 driver.
 
-The string "jdbc:sqlite:tutorial.db"is the connection string. It contains the name of the database you wishto use. Connection strings are database dependent, so we won't go into detail about them here. You can find your connection string in the documentation for your JDBC driver.
+The string "jdbc:sqlite:tutorial.db"is the connection string. It contains the name of the database you wish to use. Connection strings are database dependent, so we won't go into detail about them here. You can find your connection string in the documentation for your JDBC driver.
 
 The "myuser" and "mypassword" strings are the user name and password, respectively, that you use to authenticate to the database.
 
 Important! When you are done with the `PersistenceManager`, make sure to close it. This cleans up any resources allocated to by the manager and ensures there are no uncommitted changes. This is done easily like this:
-{{{
-pm.close();
-}}}
+
+`pm.close();`
+
 
 The whole class looks like this:
-{{{
-import java.sql.SQLException;
 
-import org.conserve.PersistenceManager;
-
-/**
- * @author Your Name
- *
- */
-public class ConserveTutorial
-{
-
+    import java.sql.SQLException;
+    import org.conserve.PersistenceManager;
     /**
-     * @param args
-     * @throws SQLException 
+     * @author Your Name
+     *
      */
-    public static void main(String[] args) throws SQLException
+    public class ConserveTutorial
     {
-        PersistenceManager pm = new PersistenceManager("org.sqlite.JDBC",
-                      "jdbc:sqlite:tutorial.db", 
-                      "myuser", 
-                      "mypassword");
-
-        //normally you would do stuff here
-
-        pm.close();
+        /**
+         * @param args
+         * @throws SQLException 
+         */
+            public static void main(String[] args) throws SQLException
+            {
+                PersistenceManager pm = new PersistenceManager("org.sqlite.JDBC",
+                          "jdbc:sqlite:tutorial.db", 
+                          "myuser", 
+                          "mypassword");
+    
+            //normally you would do stuff here
+    
+            pm.close();
+        }
     }
-}
-}}}
+
 
 If you paste this code into a .java file, compile and run it you should find a file named "tutorial.db" in the current directory.
 That's the file SQLite uses for permanent storage of your database.
@@ -89,7 +86,7 @@ Note that the `main()` method throws `SQLException`. Normally you'd want to catc
 
 In the rest of the tutorial we will omit complete code listings and instead focus on just the parts of the code we're interested in.
 
-=Save an object:=
+## Save an object:
 Now that you have a `PersistenceManager` object, you can save objects. Let's create an instance of a simple data class and store it. We'll use an object of a class we've created and called `TextObject`, which will look something like this:
 {{{
 class TextObject
@@ -127,7 +124,7 @@ After a `ConnectionWrapper` is discarded, it returns to the
 Note that we are here calling a different version of the `saveObject` method, one that accepts a `ConnectionWrapper` as the first parameter.
 You'll find that most of the `PersistenceManager` methods follows this pattern: One version that takes a `ConnectionWrapper` as an argument and lets you handle committing, and another version that does not take a `ConnectionWrapper` argument because it handles committing for you.
 
-=Search for objects:=
+## Search for objects:
 Conserve uses a technique called search-by-example. This means that instead of manipulating strings, you work with objects.
 If you want to find, for example, all objects of a given class that share one particular property, all you have to do is create an object of this class, set the desired property, and ask Conserve to find all similar objects.
 Conserve will match all non-null properties of the example object.
@@ -224,7 +221,7 @@ We've barely scratched the surface of what Conserve can achieve with searches. F
 There are also relational classes for relations besides `Equal`: `All`, `Different`, `Greater`, `GreaterOrEqual`, `Less`, `LessOrEqual`, `Null`, and `NotNull`. They can be combined in anyway you like with the `And` and `Or` classes.
 Instead of boring you with lots of examples, we'll leave you to experiment. Have fun!
 
-=Sorting and limits:=
+## Sorting and limits:
 Sorting is done by passing objects of the type `Order` to the `getObjects` method. There are two to choose from: `Ascending` (which sorts ascending) and `Descending` (which -- surprise -- sorts descending).  These objects sort based on the non-null properties of the example object you pass to them, just like the relational classes discussed in the previous section.
 This example shows you how to sort `Person` objects descending by last name:
 {{{
@@ -269,7 +266,7 @@ List<Person> res = pm.getObjects(Person.class, new All(),
 	new Order(2, 3, new Ascending(firstNameSort), new Ascending(lastNameSort)));
 }}}
 
-=Delete objects:=
+## Delete objects:
 Deleting works exactly like searching, but instead of returning a list of found objects, the `deleteObjects` family of methods return an integer indicating how many records were deleted:
 {{{
 int deleted = pm.deleteObjects(TextObject.class, new All());
@@ -283,5 +280,5 @@ Updating an object simply consists of changing its attribute(s) and saving it ag
 
 Please note that this only works if the `PersistenceManager` you re-save the object with is the same that you originally loaded it with. If you re-save the object with a different `PersistenceManager`, a new object will be created in the database.
 
-=Advanced: =
+## Advanced: 
 Now that you have completed the basic tutorial, maybe you want to look at the [AdvancedTopics tutorial for advanced topics]. There you can learn about optimisation, BLOBS, customisation, and more.
