@@ -2,7 +2,7 @@
 
 This tutorial covers the more complicated use-cases not [covered in the tutorial](//github.com/ConserveORM/main/wiki/Tutorial). It is recommended that you complete the basic tutorial first.
 
-## =Forcing refresh of existing objects
+## Forcing refresh of existing objects
 Sometimes you want to get the latest copy of an object from the database. Conserve's instance consistency feature means that if you simply execute a new search for the object, you'll get the copy stored in memory. If you want to make sure you get the latest version in the database, you must use `PersistenceManager.refresh()`. This method takes one object as argument, and returns an updated version the same object.
 Thanks to Java's generics you do not need to manually cast the return value.
 
