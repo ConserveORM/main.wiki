@@ -279,4 +279,4 @@ Updating an object simply consists of changing its attribute(s) and saving it ag
 Please note that this only works if the `PersistenceManager` you re-save the object with is the same that you originally loaded it with. If you re-save the object with a different `PersistenceManager`, a new object will be created in the database.
 
 ## Advanced: 
-Now that you have completed the basic tutorial, maybe you want to look at the [AdvancedTopics tutorial for advanced topics]. There you can learn about optimisation, BLOBS, customisation, and more.
+Now that you have completed the basic tutorial, maybe you want [to look at the tutorial for advanced topics](//github.com/ConserveORM/main/wiki/Advanced-Topics). There you can learn about optimisation, BLOBS, customisation, and more.
