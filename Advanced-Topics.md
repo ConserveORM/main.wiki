@@ -6,7 +6,8 @@ This tutorial covers the more complicated use-cases not [covered in the tutorial
 Sometimes you want to get the latest copy of an object from the database. Conserve's instance consistency feature means that if you simply execute a new search for the object, you'll get the copy stored in memory. If you want to make sure you get the latest version in the database, you must use `PersistenceManager.refresh()`. This method takes one object as argument, and returns an updated version the same object.
 Thanks to Java's generics you do not need to manually cast the return value.
 
-    List<TextObject>objects = persistTwo.getObjects(TextObject.class, new All());
+    List<TextObject>objects 
+            = persistTwo.getObjects(TextObject.class, new All());
     TextObject copy = simpleObjects.get(0);
     
     //...lots of operations
