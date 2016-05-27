@@ -8,8 +8,7 @@
 |"FireBird":http://www.firebirdsql.org/ |<font color="0x006F00">Open source</font>|	✔ 	|
 |"HSQLDB":http://hsqldb.org/ |<font color="0x006F00">Open source</font>|	✔|
 |"MySQL":http://www.mysql.com/ |<font color="0x006F00">Open source</font>|✔|
-|"MariaDB":http://mariadb.org/ |<font color="0x006F00">Open source</font>|Planned|
-|"Ingres":http://www.actian.com/products/ingres |<font color="0x006F00">Open source</font>|Planned|
+|"MariaDB":http://mariadb.org/ |<font color="0x006F00">Open source</font>|✔|
 |"MonetDB":http://www.monetdb.org/Home |<font color="0x006F00">Open source</font>|Planned|
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|
