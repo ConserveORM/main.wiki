@@ -97,6 +97,7 @@ Now that you have a `PersistenceManager` object, you can save objects. Let's cre
     }
 
 All we have to do is create the object, fill in some data and save it:
+
     TextObject a = new TextObject();
     a.setText("The quick brown fox");
     a.setKeyWords(a.getText().split(" "));
