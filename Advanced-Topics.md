@@ -65,7 +65,7 @@ Note that whether table name case is preserved and respected is up to the underl
 ## Custom column names:
 Conserve generates unique column names from the accessor method name, but if you wish you can override this name by using the `ColumnName` annotation. The `ColumnName` annotation is applied to the accessor method, like this:
 
-    @ColumnName("MyTable")
+    @ColumnName("MyColumn")
     public int getFoo()
     {
      //...
