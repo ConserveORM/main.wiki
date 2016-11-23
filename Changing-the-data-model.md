@@ -20,7 +20,7 @@ You can only make one change at the time. For example, if you try to rename two 
 
 This is what the code would look like:
 
-    PersistenceManager pm = new PersistenceManager(driver, database, login, password);  
+    PersistenceManager pm = new PersistenceManager(driver, db, login, pw);  
     pm.updateSchema(MyUpdatedThing.class);  
     pm.close();
 
