@@ -7,13 +7,13 @@ It's done in three very simple steps:
 
 These are the changes to classes you can realise in the database using updateSchema():
 
-1. Add or remove a column.
-2. Rename a column.
-3. Change column type. 
-4. Add or remove a superclass or interface.
-5. Add or remove a subclass.
-6. Move a column from one class to one of its subclasses, superclasses, or implemented interfaces.
-7. Move a class from one superclass to another.
+- Add or remove a column.
+- Rename a column.
+- Change column type. 
+- Add or remove a superclass or interface.
+- Add or remove a subclass.
+- Move a column from one class to one of its subclasses, superclasses, or implemented interfaces.
+- Move a class from one superclass to another.
 
 
 In the case of changing a column type, data will be preserved if the new type is 'larger' than the old type and otherwise compatible. For example, if you convert a column from int to long, the data will be preserved. If you go the other way, the column contents will be erased. The same goes for incompatible types: going from int to double or double to int results in the column contents being cleared.
