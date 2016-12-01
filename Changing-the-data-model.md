@@ -17,7 +17,7 @@ These are the changes to classes you can realise in the database using updateSch
 - Change the size of a String column. 
 
 
-In the case of changing a column type, data will be preserved if the new type is 'larger' than the old type and otherwise compatible. For example, if you convert a column from int to long, the data will be preserved. If you go the other way, the column contents will be erased. The same goes for incompatible types: going from int to double or double to int results in the column contents being cleared.
+In the case of changing a column type, data will be preserved if the new type is 'larger' than the old type and otherwise compatible. For example, if you convert a column from int to long, the data will be preserved. If you go the other way, the column contents will be erased. The same goes for incompatible types: going from int to double or vice versa results in the column contents being cleared.
 
 You can only make one change at the time. For example, if you try to rename two columns at once the result is undefined.
 
