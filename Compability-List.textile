@@ -3,7 +3,7 @@
 
 |/2.Name|/2.Type|/2.Status|\2.Test suite runtime (seconds)|
 |Embedded|Server|
-|"H2":http://www.h2database.com/html/main.html|Open source|✔||14.1|
+|"H2":http://www.h2database.com/html/main.html|Open source|✔|10.4|14.1|
 |"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||33.9|
 |"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.6||
 |"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2|140.4|
