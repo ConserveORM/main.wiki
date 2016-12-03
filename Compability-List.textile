@@ -1,17 +1,17 @@
 
 *List of database engines compatible with Conserve*
 
-|/2.Name|/2.Type|/2.Status|\2.Test suite runtime|
-|Server|Embedded|
-|"H2":http://www.h2database.com/html/main.html|Open source|✔|||
-|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔|||
-|"SQLite":http://www.sqlite.org/ 	|Open source|✔|||
-|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|||
-|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	|||
-|"HSQLDB":http://hsqldb.org/ |Open source|	✔|||
-|"MySQL":http://www.mysql.com/ |Open source|✔|||
+|/2.Name|/2.Type|/2.Status|\2.Test suite runtime (seconds)|
+|Embedded|Server|
+|"H2":http://www.h2database.com/html/main.html|Open source|✔||14.1|
+|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||33.9|
+|"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.6||
+|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2||
+|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||77.3|
+|"HSQLDB":http://hsqldb.org/ |Open source|	✔|9.2||
+|"MySQL":http://www.mysql.com/ |Open source|✔||20.7|
 |"MariaDB":http://mariadb.org/ |Open source|Partial|||
-|"MonetDB":http://www.monetdb.org/Home |Open source|✔|||
+|"MonetDB":http://www.monetdb.org/Home |Open source|✔||213.2|
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|||
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|||
 |"Informix":http://ibm.com/software/data/informix/ |Proprietary|Planned|||
