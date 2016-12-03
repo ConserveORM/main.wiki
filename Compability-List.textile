@@ -3,15 +3,15 @@
 
 |/2.Name|/2.Type|/2.Status|\2.Test suite runtime (seconds)|
 |Embedded|Server|
-|"H2":http://www.h2database.com/html/main.html|Open source|✔|10.4|14.1|
-|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||33.9|
-|"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.6||
-|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2|140.4|
-|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||77.3|
 |"HSQLDB":http://hsqldb.org/ |Open source|	✔|9.2||
+|"H2":http://www.h2database.com/html/main.html|Open source|✔|10.4|14.1|
+|"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.6||
 |"MySQL":http://www.mysql.com/ |Open source|✔||20.7|
-|"MariaDB":http://mariadb.org/ |Open source|Partial|||
+|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||33.9|
+|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||77.3|
+|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2|140.4|
 |"MonetDB":http://www.monetdb.org/Home |Open source|✔||213.2|
+|"MariaDB":http://mariadb.org/ |Open source|Partial|||
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|||
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|||
 |"Informix":http://ibm.com/software/data/informix/ |Proprietary|Planned|||
