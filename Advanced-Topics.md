@@ -8,7 +8,7 @@ Thanks to Java's generics you do not need to manually cast the return value.
 
     List<TextObject>objects 
             = persistTwo.getObjects(TextObject.class, new All());
-    TextObject copy = simpleObjects.get(0);
+    TextObject copy = objects.get(0);
     
     //...lots of operations
     
