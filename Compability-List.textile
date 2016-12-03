@@ -4,8 +4,8 @@
 |/2.Name|/2.Type|/2.Status|\2.Test suite runtime (seconds)|
 |Embedded|Server|
 |"HSQLDB":http://hsqldb.org/ |Open source|	✔|16.1||
+|"H2":http://www.h2database.com/html/main.html|Open source|✔|16.2|20.8|
 |"SQLite":http://www.sqlite.org/ 	|Open source|✔|20.3||
-|"H2":http://www.h2database.com/html/main.html|Open source|✔||20.8|
 |"MySQL":http://www.mysql.com/ |Open source|✔||28.4|
 |"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||40.0|
 |"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||84.5|
