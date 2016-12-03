@@ -159,7 +159,7 @@ There are several clause classes besides `Equal`, and they all pretty much do wh
 
 You can combine several clauses using the `And` and `Or` classes. There is a special clause called `All`, which simply returns all objects of a given class.
 
-Using the search-by-example approach makes it very simple to create complex queries - Conserve will generate the appropriate joins and sub-queries for you. Here is how you find all books by authors that have written about crime (The `Author` and `Book` classes are from the Conserve test suite):  
+Using the search-by-example approach makes it very simple to create complex queries - Conserve will generate the appropriate joins and sub-queries for you. Here is how you find all books by authors that have written about crime (The `Author` and `Book` classes [can be found in the Conserve test suite](https://github.com/ConserveORM/main/tree/master/conserve/test/org/conserve/objects)):  
 
     Author crimeAuthor = new Author();
     Book crimeBook = new Book();
@@ -172,7 +172,7 @@ Using the search-by-example approach makes it very simple to create complex quer
 
 Conserve also lets you search class hierarchies.
 
-Let's say we have two classes, `FooTextObject` and `BarTextObject`, who are both direct subclasses of our class `TextObject`.
+Let's say we have two classes, [`FooTextObject`](https://github.com/ConserveORM/main/blob/master/conserve/test/org/conserve/objects/demo/FooTextObject.java) and [`BarTextObject`](https://github.com/ConserveORM/main/blob/master/conserve/test/org/conserve/objects/demo/BarTextObject.java), who are both direct subclasses of our class `TextObject`.
 We insert one object each of `FooTextObject`, `BarTextObject` and `TextObject` into the database:
 
     TextObject a = new TextObject();
@@ -220,7 +220,7 @@ Instead of boring you with lots of examples, we'll leave you to experiment. Have
 
 ## Sorting and limits:
 Sorting is done by passing objects of the type `Order` to the `getObjects` method. There are two to choose from: `Ascending` (which sorts ascending) and `Descending` (which -- surprise -- sorts descending).  These objects sort based on the non-null properties of the example object you pass to them, just like the relational classes discussed in the previous section.
-This example shows you how to sort `Person` objects descending by last name:
+This example shows you how to sort [`Person`](https://github.com/ConserveORM/main/blob/master/conserve/test/org/conserve/objects/demo/Person.java) objects descending by last name:
 
     // create the sorting object
     Person lastNameSort = new Person();
