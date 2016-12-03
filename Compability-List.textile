@@ -3,14 +3,14 @@
 
 |/2.Name|/2.Type|/2.Status|\2.Test suite runtime (seconds)|
 |Embedded|Server|
-|"HSQLDB":http://hsqldb.org/ |Open source|	✔|9.2||
-|"H2":http://www.h2database.com/html/main.html|Open source|✔|10.4|14.1|
-|"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.6||
-|"MySQL":http://www.mysql.com/ |Open source|✔||20.7|
-|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||33.9|
-|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||77.3|
-|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2|140.4|
-|"MonetDB":http://www.monetdb.org/Home |Open source|✔||213.2|
+|"HSQLDB":http://hsqldb.org/ |Open source|	✔|16.1||
+|"SQLite":http://www.sqlite.org/ 	|Open source|✔|20.3||
+|"H2":http://www.h2database.com/html/main.html|Open source|✔||20.8|
+|"MySQL":http://www.mysql.com/ |Open source|✔||28.4|
+|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||40.0|
+|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||84.5|
+|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|99.3||
+|"MonetDB":http://www.monetdb.org/Home |Open source|✔||221.7|
 |"MariaDB":http://mariadb.org/ |Open source|Partial|||
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|||
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|||
