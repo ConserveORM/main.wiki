@@ -6,7 +6,7 @@
 |"H2":http://www.h2database.com/html/main.html|Open source|✔||14.1|
 |"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||33.9|
 |"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.6||
-|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2||
+|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.2|140.4|
 |"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||77.3|
 |"HSQLDB":http://hsqldb.org/ |Open source|	✔|9.2||
 |"MySQL":http://www.mysql.com/ |Open source|✔||20.7|
