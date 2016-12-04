@@ -1,6 +1,8 @@
 Conserve uses the `java.util.logging` framework and the named logger "org.conserve".
 You can access this logger like this:  
-`Logger logger = Logger.getLogger("org.conserve");`
+`Logger logger = Logger.getLogger("org.conserve");`  
+or, alteratively, if you want to ensure yourself against future name changes:
+`Logger logger = Logger.getLogger(Defaults.LOGGER_NAME);`  
 
 If you want a log of the SQL statements Conserve sends to the database, set the log level to `FINE`:  
 
