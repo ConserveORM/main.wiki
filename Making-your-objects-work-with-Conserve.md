@@ -5,7 +5,7 @@ Don't worry, it's nothing complicated and mostly just good programming practice.
 
 This is an example of a valid object:   
 
-`    public class Foo  
+    `    public class Foo  
     {  
       private int[] data;  
       public Foo(){}  
