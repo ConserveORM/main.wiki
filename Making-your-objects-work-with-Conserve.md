@@ -3,19 +3,19 @@ Don't worry, it's nothing complicated and mostly just good programming practice.
 * No-argument constructor. The class must have a constructor that takes no arguments. It can have any access modifier (none, public, private, or protected) but it must exist.
 * Any property you wish to store in the database must have an accessor and mutator. The accessor must start with "get", then the name of the property. If the property is a boolean or Boolean the accessor can start with "is", and then the name of the property. The accessor must take no arguments. The mutator must start with "set", followed by the name of the property. The mutator must take exactly one argument of the same type as the accessor's return type. The accessor and mutator, like the constructor, can have any access modifier (none, public, private, or protected). 
 
-This is an example of a valid object:
-`public class Foo
-{
-  private int[] data;
-  public Foo(){}
-  public int [] getData()
-  {
-    return data;
-  }
-  public void setData(int [] data)
-  {
-    this.data = data;
-  }
+This is an example of a valid object:  
+`public class Foo  
+{  
+  private int[] data;  
+  public Foo(){}  
+  public int [] getData()  
+  {  
+    return data;  
+  }  
+  public void setData(int [] data)  
+  {  
+    this.data = data;  
+  }  
 }`
 
 
