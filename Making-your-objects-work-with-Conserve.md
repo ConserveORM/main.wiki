@@ -5,7 +5,7 @@ Don't worry, it's nothing complicated and mostly just good programming practice.
 
 This is an example of a valid object:   
 
-    `    public class Foo  
+    public class Foo  
     {  
       private int[] data;  
       public Foo(){}  
@@ -17,7 +17,7 @@ This is an example of a valid object:
       {  
         this.data = data;  
       }  
-    }`
+    }
 
 
 If you have more than one way of setting a property, it might be a good idea to decorate one of the accessors with the [@Transient](https://github.com/ConserveORM/main/blob/master/conserve/src/org/conserve/annotations/Transient.java) annotation. That way, you don't risk your object overwriting its own data.
