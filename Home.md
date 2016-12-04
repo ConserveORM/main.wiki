@@ -5,7 +5,8 @@ This is the Conserve Object-Relational Manager (ORM) Wiki.
 [Making your objects work with Conserve](https://github.com/ConserveORM/main/wiki/Making-your-objects-work-with-Conserve)  
 [Advanced topics tutorial](//github.com/ConserveORM/main/wiki/Advanced-Topics)  
 [Changing the data model](//github.com/ConserveORM/main/wiki/Changing-the-data-model)  
-[List of compatible database engines](//github.com/ConserveORM/main/wiki/Compability-List)
+[List of compatible database engines](//github.com/ConserveORM/main/wiki/Compability-List)  
+[Logging SQL statements](https://github.com/ConserveORM/main/wiki/Logging)  
 
 ## Keep in touch:
 Follow us on twitter [@ConserveORM](https://twitter.com/ConserveORM)
