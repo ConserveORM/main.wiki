@@ -5,6 +5,14 @@ It's done in three very simple steps:
 2. Call updateSchema() with the class you want to update.
 3. Close the PersistenceManager.
 
+This is what the code would look like:
+
+    PersistenceManager pm = new PersistenceManager(driver, db, login, pw);  
+    pm.updateSchema(MyUpdatedThing.class);  
+    pm.close();
+
+It is advisable that no other process reads or writes the class in question while it is being updated.  
+
 These are the changes to classes you can realise in the database using updateSchema():
 
 - Add or remove a column.
@@ -21,10 +29,4 @@ In the case of changing a column type, data will be preserved if the new type is
 
 You can only make one change at the time. For example, if you try to rename two columns at once the result is undefined.
 
-This is what the code would look like:
-
-    PersistenceManager pm = new PersistenceManager(driver, db, login, pw);  
-    pm.updateSchema(MyUpdatedThing.class);  
-    pm.close();
-
-It is advisable that no other process reads or writes the class in question while it is being updated.
+If you want to make than one change, split your changes up into steps, then carry out the schema update for each step.
