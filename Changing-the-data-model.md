@@ -15,14 +15,14 @@ It is advisable that no other process reads or writes the class in question whil
 
 These are the changes to classes you can realise in the database using updateSchema():
 
-- Add or remove a column.
-- Rename a column.
-- Change column type. 
+- Add or remove a column/property.
+- Rename a column/property.
+- Change column/property type. 
 - Add or remove a superclass or interface.
 - Add or remove a subclass.
-- Move a column from one class to one of its subclasses, superclasses, or implemented interfaces.
+- Move a column/property from one class to one of its subclasses, superclasses, or implemented interfaces.
 - Move a class from one superclass to another.
-- Change the size of a String column. 
+- Change the size of a String column/property. 
 
 
 In the case of changing a column type, data will be preserved if the new type is 'larger' than the old type and otherwise compatible. For example, if you convert a column from int to long, the data will be preserved. If you go the other way, the column contents will be erased. The same goes for incompatible types: going from int to double or vice versa results in the column contents being cleared.
