@@ -8,7 +8,7 @@ If you want a log of the SQL statements Conserve sends to the database, set the 
 
 `logger.setLevel(Level.FINE);`
 
-This functionality is only available on some database engines, namely:  
+This is only fully functional on some database engines, namely:  
 * HSQLDB
 * H2
 * MySQL
