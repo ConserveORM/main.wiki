@@ -39,7 +39,7 @@ Inside a method body, create an instance of the `PersistenceManager`:
                                                    "jdbc:sqlite:tutorial.db", 
                                                    "myuser", "mypassword");
 
-That's it! The "org.sqlite.JDBC" string is the class name of the JDBC driver. If you are using a JDBC version 4.0 or better driver, you can omit this. We've only included it here because SQLite does not have a version 4.0 driver.
+That's it! The "org.sqlite.JDBC" string is the class name of the JDBC driver. If you are using a JDBC version 4.0 or better driver, you can omit this. We've only included it here because SQLite does not have a version 4.0 driver. If you want to, you can pass a properties file with the relevant entries instead. 
 
 The string "jdbc:sqlite:tutorial.db" is the connection string. It contains the name of the database you wish to use. Connection strings are database dependent, so we won't go into detail about them here. You can find your connection string in the documentation for your JDBC driver.
 
