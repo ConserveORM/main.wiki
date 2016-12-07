@@ -9,7 +9,7 @@ The intended audience is a Java programmer of at least some experience, although
 
 ##What you need: 
 
-  * The Conserve .jar file. Currently you'll have to compile it, binaries will be up shortly.
+  * The Conserve .jar file. [You can download the latest version here.](https://repo1.maven.org/maven2/com/github/conserveorm/conserve/)
   * An SQL database compatible with Conserve. The [list of compatible databases can be found here](//github.com/ConserveORM/main/wiki/Compability-List). For this tutorial we will be using SQLite.
   * Read/Write permission to the database.
   * The JDBC driver for your particular database. This should be available from the database vendor's website. If not, try googling "JDBC" + the name of your database engine.
