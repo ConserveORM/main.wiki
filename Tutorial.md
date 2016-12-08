@@ -8,13 +8,13 @@ The intended audience is a Java programmer of at least some experience, although
 
 
 ##What you need: 
-
-  * The Conserve .jar file. [You can download the latest version here.](https://repo1.maven.org/maven2/com/github/conserveorm/conserve/)
-  * An SQL database compatible with Conserve. The [list of compatible databases can be found here](//github.com/ConserveORM/main/wiki/Compability-List). For this tutorial we will be using SQLite.
+  * An SQL database compatible with Conserve. The [list of compatible databases can be found here](//github.com/ConserveORM/main/wiki/Compability-List). 
   * Read/Write permission to the database.
-  * The JDBC driver for your particular database. This should be available from the database vendor's website. If not, try googling "JDBC" + the name of your database engine.
   * If your database requires a login/password, you'll need that too.
+  * The JDBC driver for your particular database. This should be available from the database vendor's website. If not, try googling "JDBC" + the name of your database engine.
+  * The Conserve .jar file. [You can download the latest version here.](https://repo1.maven.org/maven2/com/github/conserveorm/conserve/)
 
+For this tutorial we will be using SQLite.
 
 ##Getting started:
 As mentioned above, we will be using SQLite. This is because its installation is so simple, which lets us concentrate on the important aspects of Conserve instead of how to install and configure the database engine.
@@ -24,6 +24,17 @@ Follow these steps:
  * Add both jar files to the classpath. There are several ways of doing this, the simplest is to copy the files to the `$JRE_HOME/lib/ext/` folder.
 
 That's it, you've now installed Conserve and SQLite.
+
+If you're using a build system, installing Conserve is even easier. 
+Just add the relevant Maven coordinates to your build file. If you're using Maven, it looks like this:  
+
+    <dependency>
+      <groupId>com.github.conserveorm</groupId>
+      <artifactId>conserve</artifactId>
+      <version>0.7.1</version>
+    </dependency>
+
+You can find [configuration snippets for your build system here.](https://search.maven.org/#artifactdetails%7Ccom.github.conserveorm%7Cconserve%7C0.7.1%7Cjar)
 
 ##Create a `PersistenceManager`: 
 Now that everything is installed, we're ready to start programming with Conserve.
