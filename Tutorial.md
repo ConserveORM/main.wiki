@@ -26,7 +26,7 @@ Follow these steps:
 That's it, you've now installed Conserve and SQLite.
 
 If you're using a build system, installing Conserve is even easier. 
-Just add the relevant Maven coordinates to your build file. If you're using Maven, it looks like this:  
+Just add the relevant coordinates to your build file. If you're using Maven, it looks like this:  
 
     <dependency>
       <groupId>com.github.conserveorm</groupId>
