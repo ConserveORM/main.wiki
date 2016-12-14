@@ -12,6 +12,7 @@
 |"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.1|135.9|
 |"MonetDB":http://www.monetdb.org/Home |Open source|✔||204.6|
 |"MariaDB":http://mariadb.org/ |Open source|Partial|||
+|"Android via SQLDroid":https://github.com/SQLDroid/SQLDroid |Open source|Partial|||
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|||
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|||
 |"Informix":http://ibm.com/software/data/informix/ |Proprietary|Planned|||
