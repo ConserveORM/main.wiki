@@ -41,7 +41,7 @@ Now that everything is installed, we're ready to start programming with Conserve
 Just fire up your favourite code editor and create a new Java class.
 
 Then, import the Conserve library:  
-`import org.conserve.PersistenceManager;`
+`import com.github.conserveorm.PersistenceManager;`
 
 
 Inside a method body, create an instance of the `PersistenceManager`:  
@@ -64,7 +64,7 @@ Important! When you are done with the `PersistenceManager`, make sure to close i
 The whole class looks like this:
 
     import java.sql.SQLException;
-    import org.conserve.PersistenceManager;
+    import com.github.conserveorm.PersistenceManager;
     /**
      * @author Your Name
      *
