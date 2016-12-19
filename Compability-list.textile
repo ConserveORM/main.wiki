@@ -3,19 +3,23 @@
 
 |/2.Name|/2.Type|/2.Status|\2.Test suite runtime (seconds)|
 |Embedded|Server|
-|"HSQLDB":http://hsqldb.org/ |Open source|	✔|8.9||
-|"H2":http://www.h2database.com/html/main.html|Open source|✔|11.3|13.1|
-|"SQLite":http://www.sqlite.org/ 	|Open source|✔|14.8||
-|"MySQL":http://www.mysql.com/ |Open source|✔||20.8|
-|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||34.1|
+|"H2":http://www.h2database.com/html/main.html|Open source|✔|8.6|13.1|
+|"SQLite":http://www.sqlite.org/ 	|Open source|✔|13.1||
+|"MySQL":http://www.mysql.com/ |Open source|✔||16.8|
+|"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||26.1|
+|"HSQLDB":http://hsqldb.org/ |Open source|	✔|48.7||
 |"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||76.8|
-|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|84.1|135.9|
-|"MonetDB":http://www.monetdb.org/Home |Open source|✔||204.6|
+|"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|73.0|135.9|
+|"MonetDB":http://www.monetdb.org/Home |Open source|✔||186.7|
 |"MariaDB":http://mariadb.org/ |Open source|Partial|||
-|"Android via SQLDroid":https://github.com/SQLDroid/SQLDroid |Open source|Partial|||
+|"Android via SQLDroid":https://github.com/SQLDroid/SQLDroid |Open source|Partial|†||
+|"Android via H2":http://www.h2database.com/html/main.html |Open source|✔|293.6‡||
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|||
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|||
 |"Informix":http://ibm.com/software/data/informix/ |Proprietary|Planned|||
 |"DB2":http://ibm.com/software/data/db2/ |Proprietary|Planned|||
 |"MS Access":http://office.microsoft.com/en-us/access/default.aspx |Proprietary|Planned|||
 |"MaxDB":http://scn.sap.com/community/maxdb |Proprietary|Planned|||
+
+† SQLDroid does not support multiple connections, therefore it is impossible to run the whole test suite.
+‡ Android times are not on the same platform as other times, and therefore not directly comparable.
