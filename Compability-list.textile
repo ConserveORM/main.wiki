@@ -8,7 +8,7 @@
 |"MySQL":http://www.mysql.com/ |Open source|✔||16.8|
 |"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||26.1|
 |"HSQLDB":http://hsqldb.org/ |Open source|	✔|48.7||
-|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||76.8|
+|"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||68.8|
 |"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|73.0|135.9|
 |"MonetDB":http://www.monetdb.org/Home |Open source|✔||186.7|
 |"Android via H2":http://www.h2database.com/html/main.html |Open source|✔|293.6†||
