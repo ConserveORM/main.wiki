@@ -7,6 +7,7 @@ This is the Conserve Object-Relational Manager (ORM) Wiki.
 [Changing the data model](//github.com/ConserveORM/main/wiki/Changing-the-data-model)  
 [List of compatible database engines](//github.com/ConserveORM/main/wiki/Compability-List)  
 [Logging SQL statements](https://github.com/ConserveORM/main/wiki/Logging)  
+[Using Conserve on Android devices](https://github.com/ConserveORM/main/wiki/Conserve-ORM-on-Android) 
 
 ## Keep in touch:
 Follow us on twitter [@ConserveORM](https://twitter.com/ConserveORM)
