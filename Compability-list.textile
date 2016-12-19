@@ -11,9 +11,9 @@
 |"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||76.8|
 |"Apache Derby/SUN Java DB":http://db.apache.org/derby/ |Open source|✔|73.0|135.9|
 |"MonetDB":http://www.monetdb.org/Home |Open source|✔||186.7|
+|"Android via H2":http://www.h2database.com/html/main.html |Open source|✔|293.6†||
+|"Android via SQLDroid":https://github.com/SQLDroid/SQLDroid |Open source|Partial|‡||
 |"MariaDB":http://mariadb.org/ |Open source|Partial|||
-|"Android via SQLDroid":https://github.com/SQLDroid/SQLDroid |Open source|Partial|†||
-|"Android via H2":http://www.h2database.com/html/main.html |Open source|✔|293.6‡||
 |"Microsoft SQL Server":http://www.microsoft.com/sqlserver |Proprietary|Planned|||
 |"Oracle":http://www.oracle.com/database/ |Proprietary|Planned|||
 |"Informix":http://ibm.com/software/data/informix/ |Proprietary|Planned|||
@@ -21,5 +21,5 @@
 |"MS Access":http://office.microsoft.com/en-us/access/default.aspx |Proprietary|Planned|||
 |"MaxDB":http://scn.sap.com/community/maxdb |Proprietary|Planned|||
 
-† SQLDroid does not support multiple connections, therefore it is impossible to run the whole test suite.
-‡ Android times are not on the same platform as other times, and therefore not directly comparable.
+† Android times are not on the same platform as other times, and therefore not directly comparable.
+‡ SQLDroid does not support multiple connections, therefore it is impossible to run the whole test suite.
