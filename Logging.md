@@ -1,6 +1,6 @@
 Conserve uses the `java.util.logging` framework and the named logger "org.conserve".  
 You can access this logger like this:  
-`Logger logger = Logger.getLogger("org.conserve");`  
+`Logger logger = Logger.getLogger("com.github.conserveorm");`  
 or, alteratively, if you want to ensure yourself against future name changes:  
 `Logger logger = Logger.getLogger(Defaults.LOGGER_NAME);`  
 
