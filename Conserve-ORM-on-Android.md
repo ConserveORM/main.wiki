@@ -12,7 +12,7 @@ In your build.gradle file (assuming you're using a standard AndroidStudio projec
           compile 'org.sqldroid:sqldroid:1.0.3'
      }
 
-Or, if you're using H2:  
+Or if you're using H2:  
 
     dependencies{
           compile 'com.github.conserveorm:conserve:0.7.3'
