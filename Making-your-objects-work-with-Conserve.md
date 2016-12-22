@@ -22,7 +22,7 @@ This is an example of a valid object:
       }  
     }
 
-As you can see, it's just plain, old Java. No mapping files. No mandatory annotations.    
+As you can see, it's just plain, old Java. No mapping files. No mandatory annotations. No superclass to extend. No interface to implement.    
 
 
 If you have more than one way of setting a property, it might be a good idea to decorate one of the accessors with the [@Transient](https://github.com/ConserveORM/main/blob/master/conserve/src/org/conserve/annotations/Transient.java) annotation. That way, you don't risk your object overwriting its own data.
