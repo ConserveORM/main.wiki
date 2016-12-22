@@ -36,4 +36,4 @@ The last two parameters are username and password, you don't need them on an emb
 
 That's it! Don't forget to call `pm.close();` when you're done with your connection or when the app closes.
 
-If you're using the H2 driver, you can also easily connect to a database server via the internet, as long as your app has the proper permissions. 
+If you're using the H2 driver you can also easily connect to a database server via the internet, as long as your app has the proper permissions. 
