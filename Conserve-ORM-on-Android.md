@@ -2,7 +2,7 @@ Conserve can also be used on Android devices.
 You have two options: 
 
 1. Use native Android database via SQLDroid. This is the fastest and most space-efficient as the SQLDroid binary only takes up 49 KB, but you can only use one database connection at a time.
-2. Use the pure java H2 database. This is offers full compatibility with multiple threads accessing the database at the same time, but weighs in at 1.8 MB. 
+2. Use the pure java H2 database. This is offers full compatibility with multiple connections accessing the database at the same time, but weighs in at 1.8 MB. 
 
 Here's how to do it.
 In your build.gradle file (assuming you're using a standard AndroidStudio project), add these dependencies:
