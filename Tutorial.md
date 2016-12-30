@@ -224,7 +224,7 @@ We can also find all instances of `TextObject` that contain the keyword "rabbit"
 This code should output "1".
 
 We've barely scratched the surface of what Conserve can achieve with searches. For example, the inheritance-based search demonstrated above also works with interfaces.
-There are also relational classes for relations besides `Equal`: `All`, `Different`, `Greater`, `GreaterOrEqual`, `Less`, `LessOrEqual`, `Null`, and `NotNull`. They can be combined in anyway you like with the `And` and `Or` classes.
+There are also relational classes for relations besides `Equal`: `All`, `Different`, `Greater`, `GreaterOrEqual`, `Less`, `LessOrEqual`, `Like`, `Null`, and `NotNull`. They can be combined in anyway you like with the `And` and `Or` classes.
 Instead of boring you with lots of examples, we'll leave you to experiment. Have fun!
 
 ## Sorting and limits:
