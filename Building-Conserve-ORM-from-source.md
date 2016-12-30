@@ -1,3 +1,5 @@
+Conserve binaries are available from [Maven Central](https://repo1.maven.org/maven2/com/github/conserveorm/conserve/), so you don't have to build it yourself - unless you want to.
+
 Building Conserve is simple:
 
 1. Install [gradle 3.2 or better.](https://gradle.org/)   
