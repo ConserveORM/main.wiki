@@ -4,7 +4,7 @@ Don't worry, it's nothing complicated and mostly just good programming practice.
 * Any property you wish to store in the database must have an accessor and mutator. The accessor must start with "get", then the name of the property. If the property is a boolean or Boolean the accessor can start with "is", and then the name of the property. The accessor must take no arguments. The mutator must start with "set", followed by the name of the property. The mutator must take exactly one argument of the same type as the accessor's return type. The accessor and mutator, like the constructor, can have any access modifier (none, public, private, or protected). 
 
 This is an example of a valid object:   
-
+```java
     public class Foo  
     {  
       private int[] data;  
@@ -21,7 +21,7 @@ This is an example of a valid object:
         this.data = data;  
       }  
     }
-
+```
 As you can see, it's just plain, old Java. No mapping files. No mandatory annotations. No superclass to extend. No interface to implement.    
 
 
