@@ -6,32 +6,32 @@ You have two options:
 
 Here's how to do it.
 In your build.gradle file (assuming you're using a standard AndroidStudio project), add these dependencies:
-
+```gradle
      dependencies{
           compile 'com.github.conserveorm:conserve:0.7.3'
           compile 'org.sqldroid:sqldroid:1.0.3'
      }
-
+```
 Or if you're using H2:  
-
+```gradle
     dependencies{
           compile 'com.github.conserveorm:conserve:0.7.3'
           compile group: 'com.h2database', name: 'h2', version:'[1.4,)'
     }
-
+```
 That's all the setup you'll need.
 Now you can create a database connection with this code:  
-     
+```java     
      PersistenceManager pm = new PersistenceManager("org.sqldroid.SQLDroidDriver",
                    "jdbc:sqldroid:/data/data/" + getPackageName() + "/mydata.db",
                    null,null);
-
+```
 Or if you're using H2:
-
+```java
      PersistenceManager pm = new PersistenceManager("org.h2.Driver",
                    "jdbc:h2:/data/data/" + getPackageName() + "/mydata.db",
                    null,null);
-
+```
 The last two parameters are username and password, you don't need them on an embedded database, which is why they are null.
 
 That's it! Don't forget to call `pm.close();` when you're done with your connection or when the app closes.
