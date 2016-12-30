@@ -23,16 +23,16 @@ That's all the setup you'll need.
 Now you can create a database connection with this code:  
 ```java     
      PersistenceManager pm 
-                 = new PersistenceManager("org.sqldroid.SQLDroidDriver",
-                   "jdbc:sqldroid:/data/data/" + getPackageName() + "/mydata.db",
-                   null,null);
+               = new PersistenceManager("org.sqldroid.SQLDroidDriver",
+                 "jdbc:sqldroid:/data/data/" + getPackageName() + "/mydata.db",
+                 null,null);
 ```
 Or if you're using H2:
 ```java
      PersistenceManager pm 
-                 = new PersistenceManager("org.h2.Driver",
-                   "jdbc:h2:/data/data/" + getPackageName() + "/mydata.db",
-                   null,null);
+               = new PersistenceManager("org.h2.Driver",
+                 "jdbc:h2:/data/data/" + getPackageName() + "/mydata.db",
+                 null,null);
 ```
 The last two parameters are username and password, you don't need them on an embedded database, which is why they are null.
 
