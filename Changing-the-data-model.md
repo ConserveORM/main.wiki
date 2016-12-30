@@ -6,11 +6,11 @@ It's done in three very simple steps:
 3. Close the PersistenceManager.
 
 This is what the code would look like:
-
+```java
     PersistenceManager pm = new PersistenceManager(driver, db, login, pw);  
     pm.updateSchema(MyUpdatedThing.class);  
     pm.close();
-
+```
 It is advisable that no other process reads or writes the class in question while it is being updated.  
 
 These are the changes to classes you can realise in the database using updateSchema():
