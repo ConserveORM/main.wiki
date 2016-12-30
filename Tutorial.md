@@ -70,14 +70,9 @@ The whole class looks like this:
     import com.github.conserveorm.PersistenceManager;
     /**
      * @author Your Name
-     *
      */
     public class ConserveTutorial
     {
-        /**
-         * @param args
-         * @throws SQLException 
-         */
         public static void main(String[] args) throws SQLException
         {
             PersistenceManager pm = 
