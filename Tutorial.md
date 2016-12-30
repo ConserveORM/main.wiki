@@ -96,7 +96,7 @@ Note that the `main()` method throws `SQLException`. Normally you'd want to catc
 In the rest of the tutorial we will omit complete code listings and instead focus on just the parts of the code we're interested in.
 
 ## Save an object:
-Now that you have a `PersistenceManager` object, you can save objects. Let's create an instance of a simple data class and store it. At this point it's probably a good idea to take a quick [glance at the requirements for objects you want to store with Conserve](https://github.com/ConserveORM/main/wiki/Making-your-objects-work-with-Conserve). We'll use an object of a class we've created and called [`TextObject`](https://github.com/ConserveORM/main/blob/master/conserve/test/org/conserve/objects/demo/TextObject.java), which will look something like this:
+Now that you have a `PersistenceManager` object, you can save objects. Let's create an instance of a simple data class and store it. At this point it's probably a good idea to take a quick [glance at the requirements for objects you want to store with Conserve](https://github.com/ConserveORM/main/wiki/Making-your-objects-work-with-Conserve). We'll use an object of a class we've created and called [`TextObject`](https://github.com/ConserveORM/main/blob/master/conserve/test/com/github/conserveorm/objects/demo/TextObject.java), which will look something like this:
 ```java
     class TextObject
     {
