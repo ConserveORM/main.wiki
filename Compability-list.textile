@@ -5,7 +5,7 @@
 |Embedded|Server|
 |"H2":http://www.h2database.com/html/main.html|Open source|✔|8.6|13.1|
 |"SQLite":http://www.sqlite.org/ 	|Open source|✔|13.1||
-|"MySQL":http://www.mysql.com/ |Open source|✔||16.8|
+|"MySQL":http://www.mysql.com/ * |Open source|✔||16.8|
 |"PostgreSQL":http://www.postgresql.org/ 	|Open source|✔||26.1|
 |"HSQLDB":http://hsqldb.org/ |Open source|	✔|48.7||
 |"FireBird":http://www.firebirdsql.org/ |Open source|	✔ 	||68.8|
@@ -21,5 +21,6 @@
 |"MS Access":http://office.microsoft.com/en-us/access/default.aspx |Proprietary|Planned|||
 |"MaxDB":http://scn.sap.com/community/maxdb |Proprietary|Planned|||
 
+&#42; Requires MySQL 5.7 or better.
 † Android times are not on the same platform as other times, and therefore not directly comparable.
 ‡ SQLDroid does not support multiple connections, therefore it is impossible to run the whole test suite.
