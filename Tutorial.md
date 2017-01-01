@@ -1,4 +1,4 @@
-#A tutorial on using Conserve.
+#A tutorial on using Conserve
 
 ##Introduction
 
