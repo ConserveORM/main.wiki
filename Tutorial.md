@@ -61,7 +61,7 @@ The "myuser" and "mypassword" strings are the user name and password, respective
 Important! When you are done with the `PersistenceManager`, make sure to close it. This cleans up any resources allocated to by the manager and ensures there are no uncommitted changes. This is done easily like this:
 
 ```java
-    pm.close();`
+    pm.close();
 ```
 
 The whole class looks like this:
