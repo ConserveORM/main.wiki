@@ -8,14 +8,14 @@ Here's how to do it.
 In your build.gradle file (assuming you're using a standard AndroidStudio project), add these dependencies:
 ```gradle
      dependencies{
-          compile 'com.github.conserveorm:conserve:0.7.3'
+          compile 'com.github.conserveorm:conserve:0.8.0'
           compile 'org.sqldroid:sqldroid:1.0.3'
      }
 ```
 Or if you're using H2:  
 ```gradle
     dependencies{
-          compile 'com.github.conserveorm:conserve:0.7.3'
+          compile 'com.github.conserveorm:conserve:0.8.0'
           compile group: 'com.h2database', name: 'h2', version:'[1.4,)'
     }
 ```
