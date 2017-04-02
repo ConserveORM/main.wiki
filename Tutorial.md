@@ -1,13 +1,13 @@
-#A tutorial on using Conserve
+# A tutorial on using Conserve
 
-##Introduction
+## Introduction
 
 This page is intended to give a walk-through of some of the features of Conserve.
 The intended audience is a Java programmer of at least some experience, although the material should be accessible to near-complete novices.  
 
 
 
-##What you need: 
+## What you need: 
   * An SQL database compatible with Conserve. The [list of compatible databases can be found here](//github.com/ConserveORM/main/wiki/Compability-List). 
   * Read/Write permission to the database.
   * If your database requires a login/password, you'll need that too.
@@ -16,7 +16,7 @@ The intended audience is a Java programmer of at least some experience, although
 
 For this tutorial we will be using SQLite.
 
-##Getting started:
+## Getting started:
 As mentioned above, we will be using SQLite. This is because its installation is so simple, which lets us concentrate on the important aspects of Conserve instead of how to install and configure the database engine.
 
 Follow these steps:
