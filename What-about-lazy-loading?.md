@@ -17,7 +17,7 @@ To create a search listener for objects of the `MyObject` class, implement the i
         }
     }
 ```
-Then pass an instance of the `MySearchListener` class as a parameter to the `getObject(...)` method.
+Then pass an instance of the `MySearchListener` class as a parameter to the `getObjects(...)` method.
 
 The listener can, of course, also be implemented as an anonymous class:
 ```java
