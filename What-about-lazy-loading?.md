@@ -22,7 +22,7 @@ Then pass an instance of the `MySearchListener` class as a parameter to the `get
 The listener can, of course, also be implemented as an anonymous class:
 ```java
     // find all objects of class MyObject
-    persistenceManager.getObjects(MyObject.class, new SearchListener<MyObject>()
+    persistenceMgr.getObjects(MyObject.class, new SearchListener<MyObject>()
     {
         @Override
         public void objectFound(MyObject result)
