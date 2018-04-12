@@ -23,7 +23,7 @@ public long myIdentifier()
 Yes. Simply add the ```@Id``` annotation to several accessors. If you have multiple identity columns, Conserve will match all of them to identify an object. 
 
 ### Example
-In this example we'll set the monthly pay of employee number 12345 to one million.
+In this example we'll set the monthly pay of employee number 123 to one million.
 
 The first example shows how it's done using 'normal' Conserve, the second example shows the same operation
 using identity columns. 
@@ -32,7 +32,7 @@ using identity columns.
 ```Java
 PersistanceManager pm = new PersistanceManager(...);
 Employee searchObject = new Employee();
-searchObject.setEmployeeId(12345);
+searchObject.setEmployeeId(123);
 Employee empl = pm.getObjects(searchObject).get(0);
 empl.setMonthlyPay(1000000);
 pm.saveObject(empl);
@@ -42,7 +42,7 @@ In this example we'll assume that the ```Employee.getEmployeeId()``` method is a
 
 ```Java
 Employee updated = new Employee();
-updated.setEmployeeId(12345);
+updated.setEmployeeId(123);
 updated.setMonthlyPay(1000000);
 PersistanceManager pm = new PersistanceManager(...);
 pm.saveObject(updated);
