@@ -2,8 +2,8 @@ Conserve uses the `java.util.logging` framework and the named logger "org.conser
 Using this framework you can get logs written to console or a file.
 
 If you're not familiar with the Java logging framework, it is recommended to [hava a look at this excellent tutorial.](http://www.vogella.com/tutorials/Logging/article.html)
-
-You can access this logger like this:  
+### Examples
+You can access Conserve's logger like this:  
 ```java
     Logger logger = Logger.getLogger("com.github.conserveorm");
 ```
