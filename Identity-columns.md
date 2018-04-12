@@ -34,7 +34,7 @@ PersistanceManager pm = new PersistanceManager(...);
 Employee searchObject = new Employee();
 searchObject.setEmployeeId(12345);
 Employee empl = pm.getObjects(searchObject).get(0);
-empl.setMonthlyPay(10000000);
+empl.setMonthlyPay(1000000);
 pm.saveObject(empl);
 ```
 #### With identity column
@@ -43,7 +43,7 @@ In this example we'll assume that the ```Employee.getEmployeeId()``` method is a
 ```Java
 Employee updated = new Employee();
 updated.setEmployeeId(12345);
-updated.setMonthlyPay(10000000);
+updated.setMonthlyPay(1000000);
 PersistanceManager pm = new PersistanceManager(...);
 pm.saveObject(updated);
 ```
