@@ -1,5 +1,6 @@
 Lazy loading is not supported by Conserve - when an object is returned by Conserve it is complete and fully initialised. 
 
+### Workarounds
 One of the advantages of lazy loading - reduced memory usage - can be achieved by using a _search listener_.
 A search listener is an object that implements the `SearchListener` interface.   
 This interface has one method `objectFound(...)` which is called once for every object in the search result.
