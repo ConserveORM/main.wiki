@@ -1,3 +1,5 @@
+Sometimes you want to change the name of a property, add a property, remove a property, or change the data type of a property. Or you might want to change the inheritance structure of an object: add or remove interfaces or changing the superclass. We call this _changing the data model_.
+
 Changing the data model is easy with Conserve.
 It's done in three very simple steps:
  
