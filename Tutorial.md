@@ -31,7 +31,7 @@ Just add the relevant coordinates to your build file. If you're using Maven, it 
     <dependency>
       <groupId>com.github.conserveorm</groupId>
       <artifactId>conserve</artifactId>
-      <version>0.8.1</version>
+      <version>1.0.1</version>
     </dependency>
 ```
 You can find [configuration snippets for your build system here.](https://search.maven.org/#artifactdetails%7Ccom.github.conserveorm%7Cconserve%7C0.8.1%7Cjar)
