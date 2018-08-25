@@ -1,7 +1,7 @@
 Conserve can also be used on Android devices.
 You have two options: 
 
-1. Use native Android database via SQLDroid. This is the fastest and most space-efficient as the SQLDroid binary only takes up 49 KB, but you can only use one database connection at a time.
+1. Use native Android database via SQLDroid. This is the fastest and most space-efficient as the SQLDroid binary only takes up 49 KB, but you can only use one database connection at a time. There are also some long-standing bugs in SQLDroid you should be aware of, particularly related to columns of type Boolean, Double, or Long.
 2. Use the pure java H2 database. This is offers full compatibility with multiple connections accessing the database at the same time, but weighs in at 1.8 MB. 
 
 ### Configuration
